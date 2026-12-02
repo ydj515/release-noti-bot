@@ -3,9 +3,9 @@
   "spring-projects/spring-framework": "v7.0.11",
   "spring-projects/spring-ai": "v2.1.0",
   "keycloak/keycloak": "26.8.2",
-  "agentgateway/agentgateway": "v1.8.0",
+  "agentgateway/agentgateway": "v1.8.1",
   "apache/apisix": "3.21.0",
-  "jetbrains/kotlin": "v2.4.21",
+  "jetbrains/kotlin": "v2.5.0",
   "karatelabs/karate": "v2.1.4",
   "Kotlin/kotlinx.coroutines": "1.11.0",
   "spring-projects/spring-data-jpa": "4.2.0"
