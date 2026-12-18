@@ -1,7 +1,7 @@
 {
   "spring-projects/spring-boot": "v4.2.0",
-  "spring-projects/spring-framework": "v7.0.11",
-  "spring-projects/spring-ai": "v2.1.0",
+  "spring-projects/spring-framework": "v7.1.1",
+  "spring-projects/spring-ai": "v2.1.1",
   "keycloak/keycloak": "26.8.3",
   "agentgateway/agentgateway": "v1.8.1",
   "apache/apisix": "3.21.0",
