@@ -1,5 +1,5 @@
 {
-  "spring-projects/spring-boot": "v4.2.0",
+  "spring-projects/spring-boot": "v4.2.1",
   "spring-projects/spring-framework": "v7.1.1",
   "spring-projects/spring-ai": "v2.1.1",
   "keycloak/keycloak": "26.8.3",
@@ -8,5 +8,5 @@
   "jetbrains/kotlin": "v2.5.0",
   "karatelabs/karate": "v2.1.5",
   "Kotlin/kotlinx.coroutines": "1.11.0",
-  "spring-projects/spring-data-jpa": "4.2.0"
+  "spring-projects/spring-data-jpa": "4.2.1"
 }
